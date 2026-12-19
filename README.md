@@ -1,2 +1,43 @@
-# vf-life
-Personal Life and Growth Management App
+# VF · 人生清单（软件分享版）
+
+一个适配手机和电脑的个人生活管理网页应用，保留墨绿色主题及 VF 图标。
+
+## 功能
+
+- 人生清单：新增、批量输入、编辑、筛选、勾选完成、删除及多选操作
+- 日历：查看和记录日程
+- 每周计划：安排每周工作和生活
+- 每日记录：饮食、训练与成功日记
+
+这是独立的软件分享版，不包含原个人应用的头像、私人清单、日记或日程。首次使用时记录为空。
+
+## 发布到 GitHub Pages（不需要安装软件）
+
+1. 解压本 ZIP 文件，打开 VF-Life-Share 文件夹。
+2. 在 https://github.com/new 创建仓库，例如 `vf-life`。若使用 GitHub Free 的 Pages 功能，选择 Public（公开）。可初始化 README。
+3. 打开仓库，点击 **Add file → Upload files**，将解压后文件夹内的所有文件和子文件夹拖入上传区域。保持 `docs/` 和 `src/` 等目录结构，不要上传 ZIP 本身或外层文件夹。
+4. 点击 **Commit changes** 提交。
+5. 打开仓库的 **Settings → Pages**，Source 选择 **Deploy from a branch**，Branch 选择 **main**，目录选择 **/docs**，点击 **Save**。
+6. 等待部署完成，在 Pages 设置中查看实际网址。通常形如 `https://你的用户名.github.io/vf-life/`。将该链接发给朋友即可。
+7. iPhone 使用 Safari 打开网址，点击共享 → 添加到主屏幕。
+
+如果只希望分享源代码而不发布网页，也可以只上传仓库，不启用 Pages。
+
+## 数据与隐私
+
+所有用户记录保存在各自设备和浏览器的本地存储中，不会提交到 GitHub 仓库，不需要账户或数据库。不会跨设备同步，也不保证离线访问。清除网站数据、使用隐私浏览或更换设备可能导致记录丢失或无法访问。可在首页「更多」中导出 JSON 备份；当前版本没有自动恢复/导入功能，请自行妥善保管备份。不要把个人记录的备份上传到公开仓库。
+
+## 开发与构建（可选）
+
+`docs/` 已包含编译结果，可以直接部署。修改源码时使用 Node.js 22.13 或以上兼容版本：
+
+```bash
+npm install
+npm run dev
+npm test
+npm run build
+```
+
+构建输出至 `docs/`。提交源码和更新后的构建结果即可更新 Pages。
+
+第三方依赖许可证见 THIRD_PARTY_NOTICES.txt。
