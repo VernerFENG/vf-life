@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 220" preserveAspectRatio="none" fill="none">
+<defs>
+ <linearGradient id="sun"><stop stop-color="#91b096" stop-opacity="0"/><stop offset=".48" stop-color="#88ae88" stop-opacity=".32"/><stop offset=".73" stop-color="#ffda8a" stop-opacity=".56"/><stop offset="1" stop-color="#afc0a1" stop-opacity=".14"/></linearGradient>
+ <path id="ridge" d="M210 230 C300 188 380 273 456 153 S635 95 686 75 Q768 42 825 92 T980 36"/>
+ <g id="h"><use xlink:href="#ridge"/><use xlink:href="#ridge" transform="translate(2 9)"/><use xlink:href="#ridge" transform="translate(4 18)"/><use xlink:href="#ridge" transform="translate(6 27)"/></g>
+</defs>
+<g stroke="url(#sun)" stroke-width=".85"><use xlink:href="#h" transform="translate(-12 -37)"/><use xlink:href="#h"/><use xlink:href="#h" transform="translate(10 38)"/><use xlink:href="#h" transform="translate(23 77)"/><use xlink:href="#h" transform="translate(36 116)"/></g>
+</svg>

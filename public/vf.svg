@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="532" height="532" viewBox="0 0 532 532">
+ <title>VF</title>
+ <defs>
+  <linearGradient id="pine" x2=".82" y2="1"><stop stop-color="#0a3a28"/><stop offset="1" stop-color="#083c2a"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="1" x2=".86" y2="0"><stop stop-color="#f4c887"/><stop offset=".51" stop-color="#ebbb6e"/><stop offset="1" stop-color="#f2c47c"/></linearGradient>
+ </defs>
+ <rect width="532" height="532" rx="132" fill="url(#pine)"/>
+ <path fill="#fff4de" d="M62 168H110Q133 168 142 188L198 293L253 184Q271 143 310 143L337 144L194 418H192Z"/>
+ <path fill="url(#gold)" d="M335 144H485L456 196H364L344 234H436L407 288H315L239 418H192Z"/>
+</svg>
